@@ -34,16 +34,12 @@
 - Cursor
 - Gemini
 - Codex
-- Windsurf
-- Cline
 - Roo Code
-- Continue
-- Aider
 - v0
 - Bolt.new
 - Lovable
 - Replit AI
-
+- and many more to my liking :)
 ---
 
 # 💻 Tech Stack
