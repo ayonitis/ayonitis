@@ -13,11 +13,12 @@
 
 # 💫 About Me
 
-- 🎓 Computer Science Student
 - 🤖 AI-assisted developer who turns ideas into working products
 - 🌐 Building modern web applications
 - 📚 Currently learning Software Engineering, DSA and System Design
 - 🚀 Interested in AI, automation and scalable software
+
+sidenote: 🔨 most of the projects are private, if an idea pops into my head, i'll probably build it
 
 ---
 
