@@ -86,7 +86,7 @@ I use AI as a development partner to prototype, iterate and build software faste
 # 📫 Connect
 
 - GitHub: https://github.com/ayonitis
-- LinkedIn: *(add your profile here)*
+- LinkedIn: *(coming soon)*
 - Portfolio: *(coming soon)*
 
 ---
