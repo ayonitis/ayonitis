@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ayon</h1>
-<h3 align="center">🤖 AI-Assisted Software Builder | Full-Stack Web Developer | BACHELORS IN CSE</h3>
+<h3 align="center">🤖 AI-Assisted Software Builder | Full-Stack Web Developer | Bachelors in CSE</h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Reality;AI-Assisted+Development;Full-Stack+Web+Applications;Always+Learning+%F0%9F%9A%80"/>
