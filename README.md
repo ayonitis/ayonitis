@@ -35,9 +35,6 @@ sidenote: 🔨 most of the projects are private, if an idea pops into my head, i
 - Cursor
 - Gemini
 - Codex
-- Roo Code
-- v0
-- Bolt.new
 - Lovable
 - Replit AI
 - and many more to my liking :)
